@@ -1,0 +1,10 @@
+{
+  "name": "My Teacher",
+  "description": "Real-time, highly qualified JEE & BSEB Class 11-12 AI Teacher.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
